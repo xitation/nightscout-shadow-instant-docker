@@ -1,0 +1,9 @@
+.env
+mongodb
+dev-mongodb
+nginx_config/*
+!nginx_config/nginx/
+nginx_config/nginx/*
+!nginx_config/nginx/proxy.conf
+!nginx_config/nginx/proxy-confs/
+!nginx_config/nginx/site-confs/
